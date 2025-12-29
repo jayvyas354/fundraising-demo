@@ -1,0 +1,65 @@
+.city-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Inter", "Roboto", sans-serif;
+}
+
+.city-header {
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.city-header h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.city-form label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.city-form input {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+}
+
+.city-form input::placeholder {
+  color: #9ca3af;
+}
+
+.city-form input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #ffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.city-form button {
+  margin-top: 12px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transition: all 0.3s ease;
+}
+
+
+
+
+.MuiBox-root {
+  border-radius: 16px;
+}
